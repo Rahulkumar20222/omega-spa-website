@@ -4,12 +4,19 @@ import App from './App';
 import './index.css';
 
 const rootElement = document.getElementById('root');
+
 if (!rootElement) {
   throw new Error('Root element not found');
 }
 
-ReactDOM.createRoot(rootElement).render(
+const app = (
   <React.StrictMode>
     <App />
   </React.StrictMode>
 );
+
+if (rootElement.hasChildNodes()) {
+  ReactDOM.hydrateRoot(rootElement, app);
+} else {
+  ReactDOM.createRoot(rootElement).render(app);
+}
