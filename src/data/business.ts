@@ -1,24 +1,58 @@
+const BUSINESS_ADDRESS =
+  "3A, 2nd Floor, Near Bikaner, Lajpat Nagar, New Delhi, Delhi 110024, India";
+
+const ENCODED_ADDRESS = encodeURIComponent(BUSINESS_ADDRESS);
+
 export const BUSINESS_INFO = {
   businessName: "OMEGA SPA",
+
   brandSubtitle: "Luxury Wellness Sanctuary",
+
   tagline: "Escape the Ordinary. Embrace the Extraordinary.",
+
+  // Contact Information
   phone: "+918797191340",
+
   displayPhone: "+91 8797191340",
+
   whatsappNumber: "918797191340",
+
   email: "omegaspainfo@gmail.com",
-  address: "3A, 2nd Floor, Near Bikaner, Lajpat Nagar, New Delhi, Delhi 110024, India",
-  streetAddress: "3A, 3rd Floor, Near Bikaner, Lajpat Nagar",
+
+  // Business Address
+  address: BUSINESS_ADDRESS,
+
+  streetAddress: "3A, 2nd Floor, Near Bikaner, Lajpat Nagar",
+
   landmark: "Near Bikaner, Lajpat Nagar",
+
   postalCode: "110024",
+
   city: "New Delhi",
+
   state: "Delhi",
+
   country: "India",
+
+  // Business Opening Hours
   openingHours: "Mon - Sun: Working 24 hours",
-  mapsSearchUrl: "https://www.google.com/maps/search/?api=1&query=3A%2C%203rd%20Floor%2C%20Near%20Bikaner%2C%20Lajpat%20Nagar%2C%20New%20Delhi%2C%20Delhi%20110024%2C%20India",
-  mapsDirectionsUrl: "https://www.google.com/maps/dir/?api=1&destination=3A%2C%203rd%20Floor%2C%20Near%20Bikaner%2C%20Lajpat%20Nagar%2C%20New%20Delhi%2C%20Delhi%20110024%2C%20India",
-  mapsEmbedUrl: "https://maps.google.com/maps?q=3A%2C%203rd%20Floor%2C%20Near%20Bikaner%2C%20Lajpat%20Nagar%2C%20New%20Delhi%2C%20Delhi%20110024%2C%20India&t=&z=17&ie=UTF8&iwloc=&output=embed",
-  whatsappDefaultMsg: "Hello OMEGA SPA, I would like to inquire about booking an appointment."
+
+  // Google Maps Search
+  mapsSearchUrl:
+    `https://www.google.com/maps/search/?api=1&query=${ENCODED_ADDRESS}`,
+
+  // Google Maps Directions
+  mapsDirectionsUrl:
+    `https://www.google.com/maps/dir/?api=1&destination=${ENCODED_ADDRESS}`,
+
+  // Google Maps Embed
+  mapsEmbedUrl:
+    `https://maps.google.com/maps?q=${ENCODED_ADDRESS}&t=&z=17&ie=UTF8&iwloc=&output=embed`,
+
+  // Default WhatsApp Inquiry Message
+  whatsappDefaultMsg:
+    "Hello OMEGA SPA, I would like to inquire about booking an appointment."
 };
 
-// Also export as SPA_INFO for backward compatibility
+// Backward compatibility
 export const SPA_INFO = BUSINESS_INFO;

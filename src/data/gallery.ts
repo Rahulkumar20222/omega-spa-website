@@ -4,169 +4,169 @@ export const GALLERY_DATA: GalleryItem[] = [
   {
     id: "g-1",
     url: "/images/gallery/amazing-wellness-spa-vip-couple-massage-suite.webp",
-    title: "VIP Couple Therapy Suite",
+    title: "VIP Couples Massage Suite",
     category: "Suites",
-    alt: "Luxury VIP Couple Massage Suite with Ambient Wall Niches and Royal Armchair at OMEGA SPA New Delhi",
+    alt: "Private couples massage suite with ambient wall lighting and an upholstered armchair at OMEGA SPA in Lajpat Nagar",
     aspect: "aspect-[4/3]"
   },
   {
     id: "g-2",
     url: "/images/gallery/amazing-wellness-spa-reception-counter-delhi.webp",
-    title: "Sanctuary Reception Desk",
+    title: "OMEGA SPA Reception",
     category: "Lounge & Ambiance",
-    alt: "Sanctuary Reception Desk with Warm Golden Lighting and Marble Counter at OMEGA SPA Lajpat Nagar",
+    alt: "OMEGA SPA reception area with warm golden lighting and marble counter in Lajpat Nagar",
     aspect: "aspect-[16/10]"
   },
   {
     id: "g-3",
     url: "/images/gallery/amazing-wellness-spa-jacuzzi-bath-rose-petals.webp",
-    title: "Rose Petal Jacuzzi Hydrotherapy",
+    title: "Private Rose Petal Jacuzzi",
     category: "Hydrotherapy",
-    alt: "Luxury Hydrotherapy Jacuzzi with Rose Petals and Mood Lighting at OMEGA SPA New Delhi",
+    alt: "Private hydrotherapy Jacuzzi bath with rose petals and ambient lighting at OMEGA SPA",
     aspect: "aspect-[4/5]"
   },
   {
     id: "g-4",
     url: "/images/gallery/amazing-wellness-spa-circular-bed-therapy-room.webp",
-    title: "Executive Circular Bed Suite",
+    title: "Private Circular Bed Spa Suite",
     category: "Suites",
-    alt: "Executive Circular Bed Therapy Room with Ambient Lighting and Glass Shower at OMEGA SPA Lajpat Nagar",
+    alt: "Circular bed spa therapy suite with warm ambient lighting and attached glass shower",
     aspect: "aspect-[3/4]"
   },
   {
     id: "g-5",
     url: "/images/gallery/amazing-wellness-spa-luxury-double-treatment-room.webp",
-    title: "Ambient Double Therapy Chamber",
+    title: "Luxury Double Treatment Room",
     category: "Therapy Rooms",
-    alt: "Private Therapy Room with Large Bed, Carved Ceiling and Blue Mood Lighting at OMEGA SPA Delhi",
+    alt: "Private spa treatment room with a large bed, carved ceiling and blue ambient lighting",
     aspect: "aspect-[16/10]"
   },
   {
     id: "g-6",
     url: "/images/gallery/amazing-wellness-spa-couple-jacuzzi-massage-chamber.webp",
-    title: "Couple Jacuzzi & Therapy Chamber",
+    title: "Couples Massage & Jacuzzi Suite",
     category: "Hydrotherapy",
-    alt: "Exclusive Couple Massage Chamber with Hydrotherapy Jacuzzi and Buddha Wall Art at OMEGA SPA",
+    alt: "Private couples massage chamber with hydrotherapy Jacuzzi and Buddha wall art at OMEGA SPA",
     aspect: "aspect-[3/4]"
   },
   {
     id: "g-7",
     url: "/images/gallery/amazing-wellness-spa-full-body-massage-therapy.webp",
-    title: "Full Body Massage Therapy",
+    title: "Full Body Oil Massage",
     category: "Treatments",
-    alt: "Professional Therapist Administering Full Body Oil Massage Therapy at OMEGA SPA New Delhi",
+    alt: "Massage therapist performing a relaxing full body oil massage treatment",
     aspect: "aspect-[4/3]"
   },
   {
     id: "g-8",
     url: "/images/gallery/amazing-wellness-spa-thai-oil-massage-treatment.webp",
-    title: "Traditional Thai Oil Massage",
+    title: "Herbal Oil Leg Massage",
     category: "Treatments",
-    alt: "Certified Therapist Performing Soothing Leg Massage with Herbal Essential Oils at OMEGA SPA",
+    alt: "Massage therapist performing a soothing leg massage using herbal essential oils",
     aspect: "aspect-[4/3]"
   },
   {
     id: "g-9",
     url: "/images/gallery/amazing-wellness-spa-twin-bed-couple-treatment-room.webp",
-    title: "Twin Bed Couple Treatment Room",
+    title: "Twin Bed Couples Massage Room",
     category: "Suites",
-    alt: "Couple Treatment Room with Twin Massage Beds, Fresh Linens and Dim Wall Sconces at OMEGA SPA",
+    alt: "Couples massage treatment room with twin massage beds, fresh linens and warm wall lighting",
     aspect: "aspect-[4/3]"
   },
   {
     id: "g-10",
     url: "/images/gallery/amazing-wellness-spa-luxury-round-bed-suite.webp",
-    title: "Private Round Bed Wellness Suite",
+    title: "Luxury Round Bed Spa Suite",
     category: "Suites",
-    alt: "Opulent Round Bed Spa Chamber with Rose Gold Accent Lighting and Attached Shower at OMEGA SPA",
+    alt: "Private round bed wellness suite with rose gold accent lighting and attached shower",
     aspect: "aspect-[3/4]"
   },
   {
     id: "g-11",
     url: "/images/gallery/amazing-wellness-spa-relaxation-waiting-lounge.webp",
-    title: "Relaxation Waiting Lounge",
+    title: "Spa Relaxation Lounge",
     category: "Lounge & Ambiance",
-    alt: "Relaxation Waiting Lounge with Leather Armchairs and Warm Ambient Backlighting at OMEGA SPA",
+    alt: "OMEGA SPA relaxation lounge with leather armchairs and warm ambient backlighting",
     aspect: "aspect-[16/10]"
   },
   {
     id: "g-12",
     url: "/images/gallery/amazing-wellness-spa-executive-lounge-interior.webp",
-    title: "Executive Lounge & Room Entrance",
+    title: "Wellness Lounge & Treatment Room Entrance",
     category: "Lounge & Ambiance",
-    alt: "Spacious Relaxation Lounge with Plush Seating and Hallway to Private Treatment Rooms",
+    alt: "Spacious spa relaxation lounge with upholstered seating and hallway leading to private treatment rooms",
     aspect: "aspect-[4/3]"
   },
   {
     id: "g-13",
     url: "/images/gallery/amazing-wellness-spa-illuminated-corridor-hallway.webp",
-    title: "Ambient Spa Hallway Corridor",
+    title: "Peaceful Spa Corridor",
     category: "Lounge & Ambiance",
-    alt: "Illuminated Spa Corridor with Warm Wood Slat Paneling and Recessed Ceiling Cove Lighting",
+    alt: "Illuminated spa hallway with wooden slat wall panels and recessed ceiling lighting",
     aspect: "aspect-[3/4]"
   },
   {
     id: "g-14",
     url: "/images/gallery/amazing-wellness-spa-private-therapy-bedroom.webp",
-    title: "Private Therapy Bedroom Suite",
+    title: "Private Spa Therapy Suite",
     category: "Suites",
-    alt: "Private Therapy Bedroom Suite with Plush Headboard, Mood Lighting and En-Suite Shower",
+    alt: "Private spa therapy suite with upholstered headboard, ambient lighting and en-suite shower",
     aspect: "aspect-[3/4]"
   },
   {
     id: "g-15",
     url: "/images/gallery/amazing-wellness-spa-dual-massage-table-room.webp",
-    title: "Atmospheric Double Massage Room",
+    title: "Double Massage Treatment Room",
     category: "Therapy Rooms",
-    alt: "Atmospheric Double Massage Room with Twin Therapy Tables and Blue Relaxation Lighting",
+    alt: "Double massage treatment room with twin therapy tables and calming blue lighting",
     aspect: "aspect-[4/3]"
   },
   {
     id: "g-16",
     url: "/images/gallery/amazing-wellness-spa-single-massage-table-room.webp",
-    title: "Private Therapy Room Table",
+    title: "Private Single Massage Room",
     category: "Therapy Rooms",
-    alt: "Single Massage Therapy Table with Clean Linens and Fresh Towels in Wood Paneled Room",
+    alt: "Single massage table with fresh towels and clean linens in a wood-paneled spa treatment room",
     aspect: "aspect-[4/3]"
   },
   {
     id: "g-17",
     url: "/images/gallery/amazing-wellness-spa-ayurvedic-therapy-room.webp",
-    title: "Serene Ayurvedic Treatment Room",
+    title: "Relaxing Massage Therapy Room",
     category: "Therapy Rooms",
-    alt: "Serene Therapy Room with Massage Table, Wood Slat Wall and Calming Ambient Glow at OMEGA SPA",
+    alt: "Private massage therapy room with a massage table, wooden slat wall and warm ambient lighting",
     aspect: "aspect-[3/4]"
   },
   {
     id: "g-18",
     url: "/images/gallery/amazing-wellness-spa-deep-tissue-back-massage.webp",
-    title: "Deep Tissue Back Therapy",
+    title: "Deep Tissue Back Massage",
     category: "Treatments",
-    alt: "Deep Tissue Back Therapy Session by Skilled Therapist in Peaceful Spa Setting",
+    alt: "Massage therapist applying targeted pressure during a deep tissue back massage session",
     aspect: "aspect-[4/3]"
   },
   {
     id: "g-19",
     url: "/images/gallery/amazing-wellness-spa-neck-shoulder-stress-relief.webp",
-    title: "Neck & Shoulder Stress Relief",
+    title: "Neck & Shoulder Massage",
     category: "Treatments",
-    alt: "Relaxing Neck and Shoulder Stress Relief Massage by Expert Therapist at OMEGA SPA",
+    alt: "Therapist performing a relaxing neck and shoulder massage treatment",
     aspect: "aspect-[4/3]"
   },
   {
     id: "g-20",
     url: "/images/gallery/amazing-wellness-spa-modern-wooden-slat-hallway.webp",
-    title: "Modern Wood-Slat Sanctuary Corridor",
+    title: "Modern Spa Interior Corridor",
     category: "Lounge & Ambiance",
-    alt: "Architectural Wood-Slat Corridor with Soft Concealed Lighting Leading to Private Treatment Chambers",
+    alt: "Modern wooden slat spa corridor with soft concealed lighting leading to private massage rooms",
     aspect: "aspect-[3/4]"
   },
   {
     id: "g-21",
     url: "/images/gallery/amazing-wellness-spa-lounge-room1-door.webp",
-    title: "Private Suite Lounge Entry",
+    title: "Private Massage Suite Entrance",
     category: "Lounge & Ambiance",
-    alt: "Private Treatment Suite Entry with Deep Warm Accents and Velvet Furnishings",
+    alt: "Private massage suite entrance with warm interior accents and velvet furnishings",
     aspect: "aspect-[4/3]"
   }
 ];
